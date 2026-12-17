@@ -1,0 +1,89 @@
+{
+  "naam": "Madeirasaus - test 151",
+  "porties": 2,
+  "voorbereiding_min": 10,
+  "totaal_min": 35,
+  "ingredienten": [
+    "40 g sjalotten gepeld",
+    "20 g ongezouten boter",
+    "100 g madeira",
+    "200 g kalfsfond",
+    "20 g koude ongezouten boter in blokjes",
+    "zout en zwarte peper"
+  ],
+  "stappen": [
+    {
+      "voor": "Doe ",
+      "koppelingen": [
+        1
+      ],
+      "na": " in de mengbeker en hak fijn. ",
+      "instelling": [
+        0,
+        5,
+        null,
+        "5"
+      ]
+    },
+    {
+      "voor": "Schraap naar beneden. Voeg ",
+      "koppelingen": [
+        2
+      ],
+      "na": " toe en fruit. ",
+      "instelling": [
+        3,
+        0,
+        "120°",
+        "1"
+      ]
+    },
+    {
+      "voor": "Voeg ",
+      "koppelingen": [
+        3
+      ],
+      "na": " toe en laat inkoken met de voor de TM7 geschikte spatbescherming volgens de handleiding. ",
+      "instelling": [
+        8,
+        0,
+        "Varoma",
+        "1"
+      ]
+    },
+    {
+      "voor": "Voeg ",
+      "koppelingen": [
+        4
+      ],
+      "na": " toe en laat zacht inkoken. ",
+      "instelling": [
+        12,
+        0,
+        "100°",
+        "1"
+      ]
+    },
+    {
+      "voor": "Laat afkoelen tot ongeveer 70 °C. Voeg ",
+      "koppelingen": [
+        5
+      ],
+      "na": " toe en meng. ",
+      "instelling": [
+        0,
+        30,
+        null,
+        "3"
+      ]
+    },
+    {
+      "voor": "Breng op smaak met ",
+      "koppelingen": [
+        6
+      ],
+      "na": " en serveer.",
+      "instelling": null
+    }
+  ]
+}
