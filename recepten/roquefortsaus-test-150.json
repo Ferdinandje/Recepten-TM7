@@ -1,0 +1,75 @@
+{
+  "naam": "Roquefortsaus zonder room - test 150",
+  "porties": 3,
+  "voorbereiding_min": 5,
+  "totaal_min": 15,
+  "ingredienten": [
+    "20 g ongezouten boter",
+    "15 g tarwebloem",
+    "250 g volle melk",
+    "100 g roquefort",
+    "zwarte peper"
+  ],
+  "stappen": [
+    {
+      "voor": "Doe ",
+      "koppelingen": [
+        1
+      ],
+      "na": " in de mengbeker en laat smelten. ",
+      "instelling": [
+        2,
+        0,
+        "60°",
+        "1"
+      ]
+    },
+    {
+      "voor": "Voeg ",
+      "koppelingen": [
+        2
+      ],
+      "na": " toe en laat garen. ",
+      "instelling": [
+        2,
+        0,
+        "100°",
+        "2"
+      ]
+    },
+    {
+      "voor": "Voeg ",
+      "koppelingen": [
+        3
+      ],
+      "na": " toe en laat de saus binden. ",
+      "instelling": [
+        6,
+        0,
+        "90°",
+        "3"
+      ]
+    },
+    {
+      "voor": "Voeg ",
+      "koppelingen": [
+        4
+      ],
+      "na": " in stukjes toe en laat smelten. ",
+      "instelling": [
+        2,
+        0,
+        "70°",
+        "3"
+      ]
+    },
+    {
+      "voor": "Breng op smaak met ",
+      "koppelingen": [
+        5
+      ],
+      "na": " en serveer.",
+      "instelling": null
+    }
+  ]
+}
