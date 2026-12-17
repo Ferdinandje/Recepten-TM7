@@ -1,0 +1,77 @@
+{
+  "naam": "Mosterdroomsaus - test 140",
+  "porties": 4,
+  "voorbereiding_min": 5,
+  "totaal_min": 20,
+  "ingredienten": [
+    "40 g sjalotten gepeld",
+    "20 g ongezouten boter",
+    "150 g gevogeltefond",
+    "150 g room",
+    "20 g dijonmosterd",
+    "zout en zwarte peper"
+  ],
+  "stappen": [
+    {
+      "voor": "Doe ",
+      "koppelingen": [
+        1
+      ],
+      "na": " in de mengbeker en hak fijn. ",
+      "instelling": [
+        0,
+        5,
+        null,
+        "5"
+      ]
+    },
+    {
+      "voor": "Schraap naar beneden. Voeg ",
+      "koppelingen": [
+        2
+      ],
+      "na": " toe en fruit. ",
+      "instelling": [
+        3,
+        0,
+        "120°",
+        "1"
+      ]
+    },
+    {
+      "voor": "Voeg ",
+      "koppelingen": [
+        3,
+        4
+      ],
+      "na": " toe en laat zacht koken. ",
+      "instelling": [
+        10,
+        0,
+        "100°",
+        "1"
+      ]
+    },
+    {
+      "voor": "Voeg ",
+      "koppelingen": [
+        5
+      ],
+      "na": " toe en meng. ",
+      "instelling": [
+        0,
+        20,
+        null,
+        "3"
+      ]
+    },
+    {
+      "voor": "Breng op smaak met ",
+      "koppelingen": [
+        6
+      ],
+      "na": " en serveer.",
+      "instelling": null
+    }
+  ]
+}
