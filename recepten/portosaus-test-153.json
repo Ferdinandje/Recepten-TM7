@@ -1,0 +1,89 @@
+{
+  "naam": "Portosaus - test 153",
+  "porties": 4,
+  "voorbereiding_min": 8,
+  "totaal_min": 30,
+  "ingredienten": [
+    "40 g sjalotten gepeld",
+    "20 g ongezouten boter",
+    "150 g rode porto",
+    "200 g kalfsfond",
+    "25 g koude ongezouten boter in blokjes",
+    "zout en zwarte peper"
+  ],
+  "stappen": [
+    {
+      "voor": "Doe ",
+      "koppelingen": [
+        1
+      ],
+      "na": " in de mengbeker en hak fijn. ",
+      "instelling": [
+        0,
+        5,
+        null,
+        "5"
+      ]
+    },
+    {
+      "voor": "Schraap naar beneden. Voeg ",
+      "koppelingen": [
+        2
+      ],
+      "na": " toe en fruit. ",
+      "instelling": [
+        3,
+        0,
+        "120°",
+        "1"
+      ]
+    },
+    {
+      "voor": "Voeg ",
+      "koppelingen": [
+        3
+      ],
+      "na": " toe en laat inkoken met de geschikte spatbescherming volgens de TM7-handleiding. ",
+      "instelling": [
+        8,
+        0,
+        "120°",
+        "1"
+      ]
+    },
+    {
+      "voor": "Voeg ",
+      "koppelingen": [
+        4
+      ],
+      "na": " toe en laat inkoken. ",
+      "instelling": [
+        10,
+        0,
+        "100°",
+        "1"
+      ]
+    },
+    {
+      "voor": "Laat afkoelen tot ongeveer 70 °C. Voeg ",
+      "koppelingen": [
+        5
+      ],
+      "na": " toe en meng. ",
+      "instelling": [
+        0,
+        30,
+        null,
+        "3"
+      ]
+    },
+    {
+      "voor": "Breng op smaak met ",
+      "koppelingen": [
+        6
+      ],
+      "na": " en serveer.",
+      "instelling": null
+    }
+  ]
+}
