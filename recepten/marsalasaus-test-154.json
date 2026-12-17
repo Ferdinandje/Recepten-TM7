@@ -1,0 +1,89 @@
+{
+  "naam": "Marsalasaus - test 154",
+  "porties": 3,
+  "voorbereiding_min": 7,
+  "totaal_min": 25,
+  "ingredienten": [
+    "35 g sjalotten gepeld",
+    "20 g ongezouten boter",
+    "100 g droge marsala",
+    "150 g kalfsfond",
+    "80 g room",
+    "zout en zwarte peper"
+  ],
+  "stappen": [
+    {
+      "voor": "Doe ",
+      "koppelingen": [
+        1
+      ],
+      "na": " in de mengbeker en hak fijn. ",
+      "instelling": [
+        0,
+        5,
+        null,
+        "5"
+      ]
+    },
+    {
+      "voor": "Schraap naar beneden. Voeg ",
+      "koppelingen": [
+        2
+      ],
+      "na": " toe en fruit. ",
+      "instelling": [
+        3,
+        0,
+        "120°",
+        "1"
+      ]
+    },
+    {
+      "voor": "Voeg ",
+      "koppelingen": [
+        3
+      ],
+      "na": " toe en laat inkoken met de geschikte spatbescherming volgens de TM7-handleiding. ",
+      "instelling": [
+        6,
+        0,
+        "120°",
+        "1"
+      ]
+    },
+    {
+      "voor": "Voeg ",
+      "koppelingen": [
+        4
+      ],
+      "na": " toe en laat inkoken. ",
+      "instelling": [
+        7,
+        0,
+        "100°",
+        "1"
+      ]
+    },
+    {
+      "voor": "Voeg ",
+      "koppelingen": [
+        5
+      ],
+      "na": " toe en verwarm. ",
+      "instelling": [
+        2,
+        0,
+        "90°",
+        "2"
+      ]
+    },
+    {
+      "voor": "Breng op smaak met ",
+      "koppelingen": [
+        6
+      ],
+      "na": " en serveer.",
+      "instelling": null
+    }
+  ]
+}
