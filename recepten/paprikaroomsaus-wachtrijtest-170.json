@@ -1,0 +1,91 @@
+{
+  "naam": "Paprikaroomsaus - wachtrijtest 170",
+  "porties": 4,
+  "voorbereiding_min": 8,
+  "totaal_min": 30,
+  "ingredienten": [
+    "40 g sjalotten gepeld",
+    "20 g ongezouten boter",
+    "150 g rode paprika in stukjes",
+    "100 g groentefond",
+    "180 g volle room",
+    "5 g gerookt paprikapoeder",
+    "zout en zwarte peper"
+  ],
+  "stappen": [
+    {
+      "voor": "Doe ",
+      "koppelingen": [
+        1
+      ],
+      "na": " in de mengbeker en hak fijn. ",
+      "instelling": [
+        0,
+        5,
+        null,
+        "5"
+      ]
+    },
+    {
+      "voor": "Schraap naar beneden. Voeg ",
+      "koppelingen": [
+        2
+      ],
+      "na": " toe en fruit de sjalotten. ",
+      "instelling": [
+        3,
+        0,
+        "120°",
+        "1"
+      ]
+    },
+    {
+      "voor": "Voeg ",
+      "koppelingen": [
+        3
+      ],
+      "na": " toe en laat zachtjes garen. ",
+      "instelling": [
+        5,
+        0,
+        "100°",
+        "1"
+      ]
+    },
+    {
+      "voor": "Voeg ",
+      "koppelingen": [
+        4,
+        5
+      ],
+      "na": " toe en laat zachtjes indikken zonder hard te koken. Gebruik de geschikte TM7-spatbescherming volgens de handleiding. ",
+      "instelling": [
+        9,
+        0,
+        "95°",
+        "1"
+      ]
+    },
+    {
+      "voor": "Laat de saus afkoelen tot ongeveer 70 °C. Voeg ",
+      "koppelingen": [
+        6
+      ],
+      "na": " toe en meng met gesloten deksel. ",
+      "instelling": [
+        0,
+        20,
+        null,
+        "3"
+      ]
+    },
+    {
+      "voor": "Breng op smaak met ",
+      "koppelingen": [
+        7
+      ],
+      "na": ". Serveer warm bij kip of groenten. ",
+      "instelling": null
+    }
+  ]
+}
