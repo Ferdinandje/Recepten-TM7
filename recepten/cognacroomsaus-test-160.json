@@ -1,0 +1,93 @@
+{
+  "naam": "Cognacroomsaus - test 160",
+  "porties": 5,
+  "voorbereiding_min": 8,
+  "totaal_min": 35,
+  "ingredienten": [
+    "40 g sjalotten gepeld",
+    "20 g ongezouten boter",
+    "160 g gevogeltefond",
+    "25 g cognac",
+    "180 g volle room",
+    "10 g dijonmosterd",
+    "15 g koude ongezouten boter in blokjes",
+    "zout en zwarte peper"
+  ],
+  "stappen": [
+    {
+      "voor": "Doe ",
+      "koppelingen": [
+        1
+      ],
+      "na": " in de mengbeker en hak fijn. ",
+      "instelling": [
+        0,
+        5,
+        null,
+        "5"
+      ]
+    },
+    {
+      "voor": "Schraap naar beneden. Voeg ",
+      "koppelingen": [
+        2
+      ],
+      "na": " toe en fruit. ",
+      "instelling": [
+        3,
+        0,
+        "120°",
+        "1"
+      ]
+    },
+    {
+      "voor": "Voeg eerst de fond en daarna de cognac toe: ",
+      "koppelingen": [
+        3,
+        4
+      ],
+      "na": ". Laat zachtjes inkoken met de geschikte spatbescherming volgens de TM7-handleiding. Niet flamberen. ",
+      "instelling": [
+        6,
+        0,
+        "100°",
+        "1"
+      ]
+    },
+    {
+      "voor": "Voeg ",
+      "koppelingen": [
+        5,
+        6
+      ],
+      "na": " toe en laat de saus zachtjes indikken. ",
+      "instelling": [
+        10,
+        0,
+        "95°",
+        "1"
+      ]
+    },
+    {
+      "voor": "Laat de saus afkoelen tot ongeveer 70 °C. Voeg ",
+      "koppelingen": [
+        7
+      ],
+      "na": " toe en meng met gesloten deksel. ",
+      "instelling": [
+        0,
+        20,
+        null,
+        "2"
+      ]
+    },
+    {
+      "voor": "Breng op smaak met ",
+      "koppelingen": [
+        8
+      ],
+      "na": ". Serveer de saus warm. ",
+      "instelling": null
+    }
+  ]
+}
