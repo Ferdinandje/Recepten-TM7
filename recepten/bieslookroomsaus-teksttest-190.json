@@ -1,0 +1,53 @@
+{
+  "naam": "Bieslookroomsaus - teksttest 190",
+  "porties": 3,
+  "voorbereiding_min": 5,
+  "totaal_min": 15,
+  "ingredienten": [
+    "150 g volle room",
+    "80 g groentefond",
+    "5 g maïzena",
+    "8 g fijngesneden bieslook"
+  ],
+  "stappen": [
+    {
+      "voor": "Doe ",
+      "koppelingen": [
+        1,
+        2,
+        3
+      ],
+      "na": " in de mengbeker en meng.",
+      "instelling": [
+        0,
+        10,
+        null,
+        "3"
+      ]
+    },
+    {
+      "voor": "Laat de saus zachtjes indikken.",
+      "koppelingen": [],
+      "na": "",
+      "instelling": [
+        6,
+        0,
+        "95°",
+        "2"
+      ]
+    },
+    {
+      "voor": "Laat afkoelen tot ongeveer 70 °C. Voeg ",
+      "koppelingen": [
+        4
+      ],
+      "na": " toe en meng met gesloten deksel.",
+      "instelling": [
+        0,
+        20,
+        null,
+        "2"
+      ]
+    }
+  ]
+}
