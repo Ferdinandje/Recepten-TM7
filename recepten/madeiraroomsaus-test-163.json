@@ -1,0 +1,107 @@
+{
+  "naam": "Madeiraroomsaus - test 163",
+  "porties": 4,
+  "voorbereiding_min": 8,
+  "totaal_min": 35,
+  "ingredienten": [
+    "40 g sjalotten gepeld",
+    "20 g ongezouten boter",
+    "100 g madeira",
+    "150 g kalfsfond",
+    "180 g volle room",
+    "10 g dijonmosterd",
+    "5 g worcestersaus",
+    "20 g koude ongezouten boter in blokjes",
+    "zout en zwarte peper"
+  ],
+  "stappen": [
+    {
+      "voor": "Doe ",
+      "koppelingen": [
+        1
+      ],
+      "na": " in de mengbeker en hak fijn. ",
+      "instelling": [
+        0,
+        5,
+        null,
+        "5"
+      ]
+    },
+    {
+      "voor": "Schraap naar beneden. Voeg ",
+      "koppelingen": [
+        2
+      ],
+      "na": " toe en fruit. ",
+      "instelling": [
+        3,
+        0,
+        "120°",
+        "1"
+      ]
+    },
+    {
+      "voor": "Voeg ",
+      "koppelingen": [
+        3
+      ],
+      "na": " toe en laat rustig inkoken. Gebruik de geschikte TM7-spatbescherming volgens de handleiding. ",
+      "instelling": [
+        7,
+        0,
+        "100°",
+        "1"
+      ]
+    },
+    {
+      "voor": "Voeg ",
+      "koppelingen": [
+        4,
+        5
+      ],
+      "na": " toe en laat de saus zachtjes indikken zonder hard te koken. ",
+      "instelling": [
+        10,
+        0,
+        "95°",
+        "1"
+      ]
+    },
+    {
+      "voor": "Laat de saus afkoelen tot ongeveer 70 °C. Voeg ",
+      "koppelingen": [
+        6,
+        7
+      ],
+      "na": " toe en meng met gesloten deksel. ",
+      "instelling": [
+        0,
+        20,
+        null,
+        "2"
+      ]
+    },
+    {
+      "voor": "Voeg ",
+      "koppelingen": [
+        8
+      ],
+      "na": " toe en meng met gesloten deksel tot de saus glanst. Verwarm daarna niet opnieuw tot het kookpunt. ",
+      "instelling": [
+        0,
+        30,
+        null,
+        "3"
+      ]
+    },
+    {
+      "voor": "Breng op smaak met ",
+      "koppelingen": [
+        9
+      ],
+      "na": ". Serveer de saus warm bij rundvlees, kalfsvlees of gevogelte. ",
+      "instelling": null
+    }
+  ]
+}
