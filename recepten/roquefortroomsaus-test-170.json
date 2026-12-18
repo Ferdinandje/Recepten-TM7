@@ -1,0 +1,77 @@
+{
+  "naam": "Roquefortroomsaus - test 170",
+  "porties": 3,
+  "voorbereiding_min": 5,
+  "totaal_min": 20,
+  "ingredienten": [
+    "30 g sjalotten gepeld",
+    "15 g ongezouten boter",
+    "80 g zoutarme groentefond",
+    "180 g volle room",
+    "100 g roquefort in kleine blokjes",
+    "zwarte peper"
+  ],
+  "stappen": [
+    {
+      "voor": "Doe ",
+      "koppelingen": [
+        1
+      ],
+      "na": " in de mengbeker en hak fijn. ",
+      "instelling": [
+        0,
+        5,
+        null,
+        "5"
+      ]
+    },
+    {
+      "voor": "Schraap naar beneden. Voeg ",
+      "koppelingen": [
+        2
+      ],
+      "na": " toe en fruit de sjalotten. ",
+      "instelling": [
+        3,
+        0,
+        "120°",
+        "1"
+      ]
+    },
+    {
+      "voor": "Voeg ",
+      "koppelingen": [
+        3,
+        4
+      ],
+      "na": " toe en laat zachtjes inkoken zonder hard te koken. Gebruik indien nodig de geschikte TM7-spatbescherming volgens de handleiding. ",
+      "instelling": [
+        7,
+        0,
+        "95°",
+        "1"
+      ]
+    },
+    {
+      "voor": "Voeg ",
+      "koppelingen": [
+        5
+      ],
+      "na": " toe en laat de kaas met gesloten deksel smelten. ",
+      "instelling": [
+        3,
+        0,
+        "80°",
+        "2"
+      ]
+    },
+    {
+      "voor": "Breng op smaak met ",
+      "koppelingen": [
+        6
+      ],
+      "na": ". Proef alvorens eventueel extra zout toe te voegen. Serveer warm bij steak, groenten of pasta. ",
+      "instelling": null
+    }
+  ]
+}
